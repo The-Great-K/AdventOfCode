@@ -8,6 +8,10 @@ public record Point(double x, double y) {
         return new Point(this.x + x, this.y + y);
     }
 
+    public Point move(Direction direction) {
+        return new Point(this.x + direction.getX(), this.y + direction.getX());
+    }
+
     public static Point of(double x, double y) {
         return new Point(x, y);
     }
