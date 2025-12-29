@@ -9,6 +9,13 @@ public class Distance {
         return Math.sqrt(dx * dx + dy * dy);
     }
 
+    public static double euclidean3d(Point3D a, Point3D b) {
+        double dx = a.x() - b.x();
+        double dy = a.y() - b.y();
+        double dz = a.z() - b.z();
+        return Math.sqrt(dx * dx + dy * dy + dz * dz);
+    }
+
     public static double taxicab(Point a, Point b) {
         double dx = Math.abs(a.x() - b.x());
         double dy = Math.abs(a.y() - b.y());

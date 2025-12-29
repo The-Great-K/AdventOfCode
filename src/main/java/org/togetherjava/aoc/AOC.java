@@ -4,6 +4,6 @@ import org.togetherjava.aoc.internal.AocRunner;
 
 public class AOC {
     public static void main(String[] args) {
-        AocRunner.run(2025, 7);
+        AocRunner.run(2025, 8);
     }
 }
