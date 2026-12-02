@@ -14,10 +14,7 @@ public class Day01 implements PuzzleSolution {
     @Override
     public Object part1(PuzzleInput input) {
         Map<Integer, Integer> frequency = new HashMap<>();
-        input.getLines().forEach(line -> {
-            int num = Integer.parseInt(line);
-            frequency.put(num, frequency.getOrDefault(num, 0) + 1);
-        });
+        input.getLines().forEach(line -> frequency.merge(Integer.parseInt(line), 1, Integer::sum));
 
         List<Integer> frequent = frequency.keySet().stream().sorted(Comparator.comparingInt(frequency::get).reversed()).toList();
 
@@ -27,10 +24,7 @@ public class Day01 implements PuzzleSolution {
     @Override
     public Object part2(PuzzleInput input) {
         Map<Integer, Integer> frequency = new HashMap<>();
-        input.getLines().forEach(line -> {
-            int num = Integer.parseInt(line);
-            frequency.put(num, frequency.getOrDefault(num, 0) + 1);
-        });
+        input.getLines().forEach(line -> frequency.merge(Integer.parseInt(line), 1, Integer::sum));
 
         List<Integer> frequent = frequency.keySet().stream().sorted(Comparator.comparingInt(frequency::get)).toList();
 
