@@ -3,9 +3,9 @@ package org.togetherjava.aoc;
 import org.togetherjava.aoc.internal.AocRunner;
 
 public class AOC {
-    public static void main(String[] args) {
+    static void main() {
         long startTime = System.currentTimeMillis();
-        AocRunner.run(2026, 3);
+        AocRunner.run(2026, 4);
         System.out.println("Time Taken: " + (System.currentTimeMillis() - startTime));
     }
 }
