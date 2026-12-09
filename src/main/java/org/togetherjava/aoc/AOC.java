@@ -5,7 +5,7 @@ import org.togetherjava.aoc.internal.AocRunner;
 public class AOC {
     public static void main(String[] args) {
         long startTime = System.currentTimeMillis();
-        AocRunner.run(2026, 5);
+        AocRunner.run(2026, 6);
         System.out.println("Time Taken: " + (System.currentTimeMillis() - startTime));
     }
 }
